@@ -1,8 +1,8 @@
 {
   "package": "com.leandro.casamaquinas",
-  "versionCode": 48,
-  "versionName": "3.9",
+  "versionCode": 49,
+  "versionName": "4.0",
   "delivery": "github",
-  "url": "https://raw.githubusercontent.com/eletricistaleandropg/eletricistaleandropg.github.io/main/casa-maquinas-jbs/Casa_de_Maquinas_JBS_3.9.apk",
-  "sha256": "ebab79fd3ad09f68b991ddf4b4e93cc7e5d80f7dbba0f2a5499a4c4e81edaad7"
+  "url": "https://raw.githubusercontent.com/eletricistaleandropg/eletricistaleandropg.github.io/main/casa-maquinas-jbs/Casa_de_Maquinas_JBS_4.0.apk",
+  "sha256": "e72f3df43581470441f6f9fa3418fc23390c359a19f06ccc644705345b1cc96d"
 }
